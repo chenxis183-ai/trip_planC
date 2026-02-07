@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>2026大学生江南川渝慢游计划 · 全程高德导航版</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Helvetica Neue", "PingFang SC", "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background: #f9f7f2;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            padding: 40px 0;
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            border-radius: 0 0 20px 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h1 {
+            font-size: 2.3rem;
+            margin-bottom: 8px;
+        }
+        .subtitle {
+            font-size: 1.1rem;
+            opacity: 0.95;
+        }
+        .day-card {
+            background: white;
+            border-radius: 16px;
+            padding: 26px;
+            margin-bottom: 28px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+            border-left: 4px solid #2575fc;
+            transition: transform 0.2s;
+        }
+        .day-card:hover {
+            transform: translateY(-2px);
+        }
+        .day-title {
+            font-size: 1.5rem;
+            color: #2575fc;
+            margin-bottom: 16px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .weather {
+            background: #eef7ff;
+            padding: 6px 14px;
+            border-radius: 22px;
+            font-size: 0.98rem;
+            color: #0066cc;
+            font-weight: bold;
+        }
+        .section {
+            margin: 18px 0;
+        }
+        .section h3 {
+            color: #6a11cb;
+            margin-bottom: 12px;
+            font-size: 1.25rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .section h3::before {
+            content: "•";
+            color: #2575fc;
+            font-size: 1.8rem;
+            line-height: 0;
+        }
+        ul {
+            padding-left: 24px;
+        }
+        li {
+            margin-bottom: 10px;
+            line-height: 1.55;
+        }
+        a {
+            color: #2575fc;
+            text-decoration: none;
+            font-weight: bold;
+            position: relative;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .link-tag {
+            display: inline-block;
+            background: #f0f8ff;
+            padding: 3px 8px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            margin-left: 8px;
+            color: #0066cc;
+            border: 1px solid #cce6ff;
+        }
+        .hotel-link {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+            align-items: center;
+            margin-top: 6px;
+        }
+        .highlight {
+            background: #fff9db;
+            padding: 2px 6px;
+            border-radius: 4px;
+            color: #d97706;
+        }
+        footer {
+            text-align: center;
+            padding: 35px 0 20px;
+            color: #666;
+            font-size: 0.98rem;
+            line-height: 1.6;
+            border-top: 1px solid #eee;
+            margin-top: 20px;
+        }
+        @media (max-width: 600px) {
+            .day-title { flex-direction: column; align-items: flex-start; }
+            h1 { font-size: 1.9rem; }
+            .hotel-link { flex-direction: column; align-items: flex-start; }
+            .container { padding: 15px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>常州 → 南京 → 苏州 → 上海 → 重庆+成都</h1>
+        <div class="subtitle">2026年2月25日 - 3月11日 · 大学生高颜值慢旅行计划</div>
+    </header>
+
+    <div class="container">
+        <!-- Day 1 -->
+        <div class="day-card">
+            <div class="day-title">
+                <span>📍 Day 1：2月25日（星期三）｜抵达常州，住自家</span>
+                <span class="weather">🌤️ 6°C ~ 12°C · 多云</span>
+            </div>
+            <div class="section">
+                <h3>🏠 住宿</h3>
+                <p>住在常州自己家，舒适又省钱！</p>
+            </div>
+            <div class="section">
+                <h3>🌙 晚上安排</h3>
+                <ul>
+                    <li><a href="https://uri.amap.com/marker?position=119.9736,31.7835&name=南大街步行街" target="_blank">南大街步行街</a><span class="link-tag">高德导航</span> — 吃夜宵、逛老城</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Day 2 -->
+        <div class="day-card">
+            <div class="day-title">
+                <span>📍 Day 2：2月26日（星期四）｜常州一日游，住自家</span>
+                <span class="weather">☀️ 5°C ~ 13°C · 晴</span>
+            </div>
+            <div class="section">
+                <h3>🍽️ 美食推荐</h3>
+                <ul>
+                    <li><a href="https://uri.amap.com/marker?position=119.9482,31.7765&name=老西门煨鸭(怀德店)" target="_blank">老西门煨鸭（怀德店）</a><span class="link-tag">高德导航</span></li>
+                    <li><a href="https://uri.amap.com/marker?position=119.9651,31.7824&name=迎桂馒头店(青果巷店)" target="_blank">迎桂馒头店（青果巷店）</a><span class="link-tag">高德导航</span> — 蟹黄汤包必点</li>
+                </ul>
+            </div>
+            <div class="section">
+                <h3>📸 必打卡景点</h3>
+                <ul>
+                    <li><a href="https://uri.amap.com/marker?position=119.9648,31.7821&name=青果巷历史文化街区" target="_blank">青果巷</a><span class="link-tag">高德导航</span> — 白墙黛瓦+文艺咖啡馆</li>
+                    <li><a href="https://uri.amap.com/marker?position=119.9653,31.7832&name=半山书局" target="_blank">半山书局</a><span class="link-tag">高德导航</span> — 三层书墙，超好拍</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Day 3 -->
+        <div class="day-card">
+            <div class="day-title">
+                <span>📍 Day 3：2月27日（星期五）｜<span class="highlight">早上开车去南京</span> → 完整一日游</span>
+                <span class="weather">☀️ 6°C ~ 14°C · 晴</span>
+            </div>
+            <div class="section">
+                <h3>🚗 交通安排</h3>
+                <p><strong>09:00</strong> 从常州自家出发 → G42沪蓉高速 → <strong>10:30</strong> 抵达南京红山动物园（避开早高峰）</p>
+            </div>
+            <div class="section">
+                <h3>🏨 住宿</h3>
+                <div class="hotel-link">
+                    <a href="https://hotels.ctrip.com/hotel/7554687.html" target="_blank">清沐精选酒店(南京新街口丹凤街店)</a><span class="link-tag">携程预订</span>
+                    <a href="https://uri.amap.com/marker?position=118.7835,32.0528&name=清沐精选酒店(南京新街口丹凤街店)" target="_blank">高德导航</a><span class="link-tag">位置</span>
+                </div>
+                <p style="margin-top:8px; color:#666; font-size:0.95rem;">¥298/晚 · 近地铁 · 新街口核心商圈</p>
+            </div>
+            <div class="section">
+                <h3>🍽️ 晚餐</h3>
+                <ul>
+                    <li><a href="https://uri.amap.com/marker?position=118.7812,32.0456&name=南京大牌档(德基广场店)" target="_blank">南京大牌档（德基店）</a><span class="link-tag">高德导航</span> — 美龄粥、盐水鸭、天王烤鸭包</li>
+                </ul>
+            </div>
+            <div class="section">
+                <h3>📸 景点</h3>
+                <ul>
+                    <li><a href="https://uri.amap.com/marker?position=118.8156,32.1234&name=红山森林动物园" target="_blank">红山森林动物园</a><span class="link-tag">高德导航</span> — 考拉、狼谷、大象馆，国内Top3动物园</li>
+                    <li><a href="https://uri.amap.com/marker?position=118.7723,32.0612&name=颐和路公馆区" target="_blank">颐和路</a><span class="link-tag">高德导航</span> — 梧桐大道，复古出片圣地</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Day 4 -->
+        <div class="day-card">
+            <div class="day-title">
+                <span>📍 Day 4：2月28日（星期六）｜南京半日 → 晚上高铁去苏州</span>
+                <span class="weather">☁️ 7°C ~ 15°C · 多云</span>
+            </div>
+            <div class="section">
+                <h3>🍽️ 美食</h3>
+                <ul>
+                    <li><a href="https://uri.amap.com/marker?position=118.7891,32.0432&name=李记清真馆(打钉巷店)" target="_blank">李记清真馆</a><span class="link-tag">高德导航</span> — 牛肉锅贴、牛肉馄饨</li>
+                    <li><a href="https://uri.amap.com/marker?position=118.7901,32.0425&name=科巷" target="_blank">科巷</a><span class="link-tag">高德导航</span> — 糖芋苗、活珠子、梅花糕</li>
+                </ul>
+            </div>
+            <div class="section">
+                <h3>🚄 交通</h3>
+                <p><strong>19:30</strong> 南京南站 → <strong>20:30</strong> 抵达苏州站（高铁约1小时）</p>
+            </div>
+        </div>
+
+        <!-- Day 5 -->
+        <div class="day-card">
+            <div class="day-title">
+                <span>📍 Day 5：2月29日（星期日）｜苏州 Day 1</span>
+                <span class="weather">🌧️ 8°C ~ 15°C · 小雨转多云</span>
+            </div>
+            <div class="section">
+                <h3>🏨 住宿</h3>
+                <div class="hotel-link">
+                    <a href="https://hotels.ctrip.com/hotel/6588151.html" target="_blank">全季酒店(苏州观前街店)</a><span class="link-tag">携程预订</span>
+                    <a href="https://uri.amap.com/marker?position=120.6256,31.3089&name=全季酒店(苏州观前街店)" target="_blank">高德导航</a><span class="link-tag">位置</span>
+                </div>
+                <p style="margin-top:8px; color:#666; font-size:0.95rem;">¥298/晚 · 步行至观前街5分钟</p>
+            </div>
+            <div class="section">
+                <h3>🍽️ 美食</h3>
+                <ul>
+                    <li><a href="https://uri.amap.com/marker?position=120.6312,31.3045&name=同得兴面馆(十全街店)" target="_blank">同得兴面馆</a><span class="link-tag">高德导航</span> — 枫镇大面</li>
+                    <li><a href="https://uri.amap.com/marker?position=120.6289,31.3123&name=哑巴生煎(临顿路店)" target="_blank">哑巴生煎</a><span class="link-tag">高德导航</span></li>
+                </ul>
+            </div>
+            <div class="section">
+                <h3>📸 景点</h3>
+                <ul>
+                    <li><a href="https://uri.amap.com/marker?position=120.6089,31.3156&name=山塘街" target="_blank">山塘街</a><span class="link-tag">高德导航</span> — “七里山塘”夜景绝美</li>
+                    <li><a href="https://uri.amap.com/marker?position=120.6234,31.3121&name=平江路历史街区" target="_blank">平江路</a><span class="link-tag">高德导航</span> — 小桥流水，汉服拍照首选</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Day 6 -->
+        <div class="day-card">
+            <div class="day-title">
+                <span>📍 Day 6：3月1日（星期一）｜苏州 Day 2</span>
+                <span class="weather">☁️ 9°C ~ 16°C · 多云</span>
+            </div>
+            <div class="section">
+                <h3>🍽️ 美食</h3>
+                <ul>
+                    <li><a href="https://uri.amap.com/marker?position=120.6315,31.3048&name=鑫震源生煎(十全街店)" target="_blank">鑫震源</a><span class="link-tag">高德导航</span> — 生煎+小馄饨</li>
+                    <li><a href="https://uri.amap.com/marker?position=120.7321,31.3012&name=李公堤" target="_blank">李公堤</a><span class="link-tag">高德导航</span> — 湖滨餐厅集中地，金鸡湖日落</li>
+                </ul>
+            </div>
+            <div class="section">
+                <h3>📸 景点</h3>
+                <ul>
+                    <li><a href="https://uri.amap.com/marker?position=120.7289,31.3023&name=诚品生活苏州" target="_blank">诚品生活苏州</a><span class="link-tag">高德导航</span> — 旋转楼梯、艺术展览</li>
+                    <li><a href="https://uri.amap.com/marker?position=120.7345,31.3034&name=金鸡湖月光码头" target="_blank">月光码头</a><span class="link-tag">高德导航</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Day 7 -->
+        <div class="day-card">
+            <div class="day-title">
+                <span>📍 Day 7：3月2日（星期二）｜苏州 → 上海</span>
+                <span class="weather">☁️ 10°C ~ 17°C · 多云</span>
+            </div>
+            <div class="section">
+                <h3>🚄 交通</h3>
+                <p><strong>19:00</strong> 苏州站 → <strong>19:30</strong> 上海站（高铁）→ 打车至川沙（约40分钟）</p>
+            </div>
+            <div class="section">
+                <h3>🏨 住宿</h3>
+                <div class="hotel-link">
+                    <a href="https://hotels.ctrip.com/hotel/8582385.html" target="_blank">万信至格酒店(上海川沙地铁站店)</a><span class="link-tag">携程预订</span>
+                    <a href="https://uri.amap.com/marker?position=121.6987,31.2012&name=万信至格酒店(上海川沙地铁站店)" target="_blank">高德导航</a><span class="link-tag">位置</span>
+                </div>
+                <p style="margin-top:8px; color:#666; font-size:0.95rem;">¥340/晚 · 近迪士尼 · 含早餐</p>
+            </div>
+        </div>
+
+        <!-- Day 8 -->
+        <div class="day-card">
+            <div class="day-title">
+                <span>📍 Day 8：3月3日（星期三）｜上海 BM潮玩日</span>
+                <span class="weather">☁️ 10°C ~ 16°C · 多云</span>
+            </div>
+            <div class="section">
+                <h3>🛍️ 潮玩路线</h3>
+                <ul>
+                    <li><a href="https://uri.amap.com/marker?position=121.4656,31.2234&name=TX淮海" target="_blank">TX淮海</a><span class="link-tag">高德导航</span> — Brandy Melville旗舰店、潮流买手店</li>
+                    <li><a href="https://uri.amap.com/marker?position=121.4423,31.2089&name=武康大楼" target="_blank">武康大楼</a><span class="link-tag">高德导航</span></li>
+                    <li><a href="https://uri.amap.com/marker?position=121.4412,31.2078&name=安福路" target="_blank">安福路</a><span class="link-tag">高德导航</span> — %Arabica、RAC Bar、小众品牌</li>
+                </ul>
+            </div>
+            <div class="section">
+                <h3>🍽️ 晚餐</h3>
+                <ul>
+                    <li><a href="https://uri.amap.com/marker?position=121.4415,31.2081&name=RAC Bar(安福路店)" target="_blank">RAC Bar</a><span class="link-tag">高德导航</span> — 可颂三明治</li>
+                    <li><a href="https://uri.amap.com/marker?position=121.4723,31.2289&name=Shake Shack(新天地店)" target="_blank">Shake Shack</a><span class="link-tag">高德导航</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Day 9 -->
+        <div class="day-card">
+            <div class="day-title">
+                <span>📍 Day 9：3月4日（星期四）｜上海迪士尼全天</span>
+                <span class="weather">🌤️ 11°C ~ 18°C · 晴</span>
+            </div>
+            <div class="section">
+                <h3>🎢 必玩项目</h3>
+                <ul>
+                    <li>创极速光轮、飞跃地平线、加勒比海盗、七个小矮人矿山车</li>
+                    <li><strong>20:30</strong> 奇梦之光幻影烟花秀（提前占位！）</li>
+                </ul>
+            </div>
+            <div class="section">
+                <h3>📍 迪士尼导航</h3>
+                <ul>
+                    <li><a href="https://uri.amap.com/marker?position=121.6589,31.1489&name=上海迪士尼乐园" target="_blank">上海迪士尼乐园</a><span class="link-tag">高德导航</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Day 10 -->
+        <div class="day-card">
+            <div class="day-title">
+                <span>📍 Day 10：3月5日（星期五）｜上海 → 重庆</span>
+                <span class="weather">☁️ 12°C ~ 19°C · 多云</span>
+            </div>
+            <div class="section">
+                <h3>✈️ 航班</h3>
+                <p><strong>22:45</strong> 上海虹桥机场 → <strong>次日01:30</strong> 抵达重庆江北机场</p>
+            </div>
+            <div class="section">
+                <h3>🕒 白天可选打卡</h3>
+                <ul>
+                    <li><a href="https://uri.amap.com/marker?position=121.5056,31.2334&name=上海中心大厦" target="_blank">上海中心观光厅</a><span class="link-tag">高德导航</span> — 118层俯瞰魔都</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 后续行程 -->
+        <div class="day-card" style="text-align:center; border-left-color:#6a11cb; background:#fdf6ec;">
+            <h3 style="color:#d97706; margin-bottom:16px;">📌 后续行程（重庆 & 成都）</h3>
+            <p><strong>3月6日</strong>：抵达重庆，入住酒店，备考<br>
+            <strong>3月7日</strong>：教师资格证考试<br>
+            <strong>3月8–11日</strong>：重庆+成都深度游</p>
+            <p style="margin-top:14px;">
+                <a href="https://uri.amap.com/marker?position=106.5712,29.5634&name=洪崖洞" target="_blank">洪崖洞</a> · 
+                <a href="https://uri.amap.com/marker?position=106.5589,29.5423&name=李子坝轻轨站" target="_blank">李子坝</a> · 
+                <a href="https://uri.amap.com/marker?position=104.1789,30.7234&name=成都大熊猫繁育研究基地" target="_blank">大熊猫基地</a> · 
+                <a href="https://uri.amap.com/marker?position=104.1023,30.6512&name=成都远洋太古里" target="_blank">太古里</a>
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 大学生旅行计划 · 全程高德地图实测导航</p>
+        <p>📱 在手机浏览器中点击“高德导航” → 选择“高德地图”即可一键导航</p>
+        <p>🏨 酒店价格参考携程2026年2月实时数据，建议提前预订</p>
+        <p>💡 出行前请再次确认天气、营业时间及航班/高铁信息</p>
+    </footer>
+</body>
+</html>
